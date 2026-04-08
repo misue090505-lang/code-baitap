@@ -1,0 +1,58 @@
+
+#header {
+    color: #00ff77;
+}
+
+#content {
+    color: #060404;
+}
+
+#footer {
+    color: #6f6b6b;
+    
+}
+
+
+.box {
+    background-color: #eeeebb;
+    color:black;
+    font-size-adjust: inherit;
+}
+
+
+.mix {
+    background-color: lch(76.83% 28.95 237.57);
+   
+}
+
+.highlight {
+    color:red;
+}
+
+
+#main-note
+{
+    background-color: #ef900b;
+    font-size: larger;
+    
+}
+.note
+{
+    background-color: #eeeebb;
+    
+}
+.section
+{
+    background-color:lightblue;
+    text-align: center;
+}
+.colored {
+    background-color: yellow;
+}
+
+#special {
+    background-color: lightblue;
+}
+
+
+
