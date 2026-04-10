@@ -1,0 +1,68 @@
+.demo-box {
+    /* Kích thước */
+    width: 300px    ;
+    height: 120px;
+
+    /* Màu sắc */
+    background-color: lightyellow;
+    color: black;
+
+    /* Chữ */
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+
+    /* Khoảng cách */
+    margin: 30px 20px 30px 20px;/*margin: top right bottom left*/
+    padding: 20px;
+
+    /* Viền */
+    border: 3px solid orange;
+    border-radius: 50px;
+
+    /* Hiệu ứng */
+    box-shadow: 3px 3px 10px gray;
+    opacity: 0.95;
+
+    /* Con trỏ */
+    cursor: pointer;
+
+    /* Canh giữa nội dung */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.demo-box-2 {
+    /* Kích thước */
+    width: 300px;
+    height: 120px;
+
+    /* Màu sắc */
+    background-color: lightyellow;
+    color: black;
+
+    /* Chữ */
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+
+    /* Khoảng cách */
+    margin: 100px;/*margin: top right bottom left*/
+    padding: 20px;
+
+    /* Viền */
+    border: 3px solid orange;
+    border-radius: 10px;
+
+    /* Hiệu ứng */
+    box-shadow: 3px 3px 10px gray;
+    opacity: 0.95;
+
+    /* Con trỏ */
+    cursor: pointer;
+
+    /* Canh giữa nội dung */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
