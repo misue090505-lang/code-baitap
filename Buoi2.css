@@ -1,0 +1,292 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 1090px;
+    justify-content: space-between;
+    display: flex;
+    gap: 20px;
+    box-sizing: border-box;
+    padding: 20px;
+    
+
+}
+.block_new {
+    width: 730px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+.block_new_left {
+    
+    width: 351px; /* Đảm bảo không vượt quá tổng 100% khi cộng với margin */
+    vertical-align: top; /* Căn chỉnh phần tử theo cạnh trên */
+    /* margin-right: 2%; Khoảng cách giữa các khối */
+    box-sizing: border-box; /* Đảm bảo padding không làm tăng chiều rộng */
+}
+.block_new_left p {
+    font-size: 14px;
+    color: gray;
+    margin: 0;
+}
+.block_new_right p {
+    font-size: 14px;
+    color: gray;
+    margin: 0;
+}
+.block_new_right {
+    width: 351px; /* Đảm bảo không vượt quá tổng 100% khi cộng với margin */
+    vertical-align: top; /* Căn chỉnh phần tử theo cạnh trên */
+    /* margin-right: 2%; Khoảng cách giữa các khối */
+    box-sizing: border-box; /* Đảm bảo padding không làm tăng chiều rộng */
+}
+.block_new_left h3{
+    width: 100%;
+    display: inline-block;
+    color: darkgreen;
+    text-transform: uppercase;
+    border-bottom: 1px solid green;
+    padding-bottom: 10px;
+}
+.block_new_right h3{
+    width: 100%;
+    display: inline-block;
+    color: darkgreen;
+    text-transform: uppercase;
+    border-bottom: 1px solid green;
+    padding-bottom: 10px;
+}
+ul.tab {
+    display: flex;      
+    gap: 10px;        
+    padding: 0;         
+    margin: 10px 0;
+    list-style: none;   
+}
+
+ul.tab li {
+    padding: 5px 6px;
+    font-size: 12px;
+    color: #888;
+    background: #F4F4F4;
+    display: inline-block;
+    border-radius: 20px;    
+}
+
+.block_new_left img {
+    width: 100%;
+    margin-bottom: 200px;
+}
+.block_new_right img {
+    width: 100%;
+    margin-bottom: 200px;
+}
+.block_new_left h4{
+   
+    font-size: 20px;
+    display:inline-block;
+    width: 100%;
+    margin: 15px 0;
+}
+.block_new_right h4{
+   
+    font-size: 20px;
+    display:inline-block;
+    width: 100%;
+    margin: 15px 0;
+}
+
+.list_more {
+    padding: 0;
+    display: inline-block;
+    list-style: none;
+    width: 100%;
+    margin: 15px 0;
+}
+
+.list_more li {
+    display:inline-block ;
+    width: 100%;
+    border-top: 1px solid lightgray; 
+    padding: 10px 0;
+}
+.list_more li a {
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+}
+.main_content {
+    
+    display: flex; /* Kích hoạt flexbox */
+    align-items: center; /* Căn giữa theo chiều dọc */
+    gap: 10px; /* Tạo khoảng cách giữa các phần tử */
+    align-items: flex-start;/* Đặt các phần tử con thẳng hàng ở đầu */
+}
+.main_content img {
+    width: 100%;
+    margin-bottom: 200px;
+}
+.main_content p {
+    font-size: 14px;
+    color: #333;
+    margin: 0;
+}
+.aside{
+    width: 300px;
+    float: right;
+    
+}
+.aside h5 {
+    font-size: 18px;
+    color: #030303;
+    background: hotpink;
+    padding: 10px;
+    margin-bottom: 10px;
+    
+
+}
+
+.aside img {
+    width: 100%;
+    margin-bottom: 20px;
+}
+.aside_content {
+    font-size: 14px;
+    color: #333;
+    margin: 0;
+    
+}
+
+.bottom {
+    
+    width: 1090px;
+    justify-content: flex-start;
+    display: flex;
+    gap: 20px;
+    box-sizing: border-box;
+    padding: 20px;
+}
+.thoi_trang {
+    width: 351px; /* Đảm bảo không vượt quá tổng 100% khi cộng với margin */
+    vertical-align: top; /* Căn chỉnh phần tử theo cạnh trên */
+    /* margin-right: 2%; Khoảng cách giữa các khối */
+    box-sizing: border-box; /* Đảm bảo padding không làm tăng chiều rộng */
+    float :left
+}
+.CNTT {
+    width: 351px; /* Đảm bảo không vượt quá tổng 100% khi cộng với margin */
+    vertical-align: top; /* Căn chỉnh phần tử theo cạnh trên */
+    /* margin-right: 2%; Khoảng cách giữa các khối */
+    box-sizing: border-box; /* Đảm bảo padding không làm tăng chiều rộng */
+
+}
+
+.thoi_trang h1 {
+    width: 100%;
+    display: inline-block;
+    color: darkgreen;
+    text-transform: uppercase;/*-- viết hoa--*/
+    border-bottom: 1px solid green;
+    padding-bottom: 10px;
+    font-size: large;
+    
+}
+.thoi_trang p {
+    font-size: 14px;
+    color: gray;
+    margin: 0;
+}
+ul.tieu_de_1 {
+    width: 100%;
+    display:inline-block;
+    text-align: left;
+    margin: 10px 0;
+    
+}
+ul.tieu_de_1 li{
+    display: inline-block;
+    text-align: center;
+    padding: 5px;
+    background-color: gray;
+    border-radius:10px ;
+}
+.thoi_trang img{
+    width: 100%;
+    height: 200px;
+}
+ul.tieu_de_2 {
+    display: inline-block;
+    width: 100%;
+    margin:15px 0;
+}
+ul.tieu_de_2 li{
+    display:inline-block ;
+    width: 100%;
+    border-top: 1px solid gray;
+    padding: 10px 0;
+    font-weight: bold;
+}
+
+
+.CNTT h3{
+    width: 100%;
+    display: inline-block;
+    color: darkgreen;
+    text-transform: uppercase;/*-- viết hoa--*/
+    border-bottom: 1px solid green;
+    padding-bottom: 10px;
+    font-size: large;
+}
+.CNTT p{
+    font-size: 14px;
+    color: gray;
+    margin: 0;
+}
+ul.tieu_de_3 {
+    width: 100%;
+    display:inline-block;
+    text-align: left;
+    margin: 10px 0;
+}
+ul.tieu_de_3 li{
+    display: inline-block;
+    text-align: center;
+    padding: 5px;
+    background-color: gray;
+    border-radius:10px ;
+}
+.CNTT img{
+    width: 100%;
+    height: 200px;
+}
+ul.tieu_de_4{
+    display: inline-block;
+    width: 100%;
+    margin:15px 0;
+}
+ul.tieu_de_4 li{
+    display:inline-block ;
+    width: 100%;
+    border-top: 1px solid gray;
+    padding: 10px 0;
+    font-weight: normal;
+}
+
+.CNTT h4 {
+    font-size: 20px;
+    display: inline-block;
+    width: 100%;
+    margin: 15px 0;
+}
+
+.thoi_trang h2 {
+    
+    font-size: 20px;
+    display: inline-block;
+    width: 100%;
+    margin: 15px 0;
+}
